@@ -33,7 +33,7 @@ A ReactJS + TailwindCSS visual coding editor inspired by MIT Scratch, featuring 
 ### 5. Hero Feature - Collision-Based Animation Swap
 
 - During playback, pairwise sprite bounding-box collisions are detected in real time (with collision-entry tracking and cooldown so sprites swap once and separate cleanly).
-- On collision, both sprites swap their animation scripts immediately—updating both the live execution and the visible blocks in the workspace—and display a collision banner on the stage.
+- On collision, both sprites swap their animation scripts immediately updating both the live execution and the visible blocks in the workspace and display a collision banner on the stage.
 - Use the **Load Collision Demo** button in the top bar for a 1-click setup (`Character 1` with `Move 10 steps` and `Character 2` with `Move -10 steps`), then click **Play All** to watch them collide and swap animations.
 
 ### 6. Responsive Layout
